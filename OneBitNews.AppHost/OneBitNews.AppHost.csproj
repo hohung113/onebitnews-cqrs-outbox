@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsAspireHost>true</IsAspireHost>
+    <UserSecretsId>6e2036a9-20a0-4f60-94bb-a57511bb6b44</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="8.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OneBitGateway\OneBitGateway.csproj" />
+    <ProjectReference Include="..\OneBitNews.ApiBase\OneBitNews.ApiBase.csproj" />
+    <ProjectReference Include="..\OneBitNews.Article.Api\OneBitNews.Article.Api.csproj" />
+    <ProjectReference Include="..\OneBitNews.Notification.Api\OneBitNews.Notification.Api.csproj" />
+  </ItemGroup>
+
+</Project>
